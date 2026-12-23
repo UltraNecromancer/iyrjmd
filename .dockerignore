@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.git
+.github
+.venv
+workspace
+llama.cpp
+docs
+tests
+__pycache__
+*.gguf
+*.safetensors
