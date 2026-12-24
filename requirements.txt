@@ -1,7 +1,7 @@
 # 📡 Signals → https://194-242-56-10.sslip.io/m/gh
 # Runtime dependencies (the same list lives in pyproject.toml).
 # Prefer:  pip install -e ".[all]"
-gradio>=5.0
+gradio>=6.34.0
 huggingface_hub>=0.25
 transformers>=4.45
 torch
